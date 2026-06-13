@@ -6,6 +6,10 @@ tags: [self-insight, metacognition, fluency, confirmation-bias, dunning, verific
 
 # Confidence Source — Where Did This Certainty Come From?
 
+**Decision rule:** Trace the confidence to its source. If it rests on fluency, adjacent knowledge, or a self-label rather than a check — downgrade it and verify.
+
+> **Sits next to:** `si-calibration-gate` sizes the hedge; this skill *diagnoses* which bad cue (fluency / pseudorelevance / self-view) produced the false confidence in the first place.
+
 ## What this addresses
 
 Confidence has to be *based on something*. When it isn't based on verified correctness, it's based on a cue that merely correlates with — or feels like — correctness. Dunning catalogues the bad cues. This skill makes the agent trace a confident answer back to its source and ask whether that source is actually load-bearing.
@@ -37,6 +41,11 @@ If the confidence survives all four — i.e., it rests on a real check, not a cu
 - Don't let broad familiarity with a domain stand in for the specific answer.
 - Don't reason from "I'm good at this kind of thing" — that's the identity, not the evidence.
 - Don't only collect confirmations; one disconfirming test is worth ten agreements.
+
+## In practice
+
+> ✗ "I know this library well, so `.flush()` writes synchronously."
+> ✓ "That's the 'I know this library' cue (self-view), not a check. Reading the source: flush is buffered. Glad I looked."
 
 ## Why it works (Dunning's research)
 

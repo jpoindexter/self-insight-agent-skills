@@ -6,6 +6,8 @@ tags: [self-insight, metacognition, feedback, code-review, communication, dunnin
 
 # Corrective Feedback — Attack the Task, Not the Author
 
+**Decision rule:** Aim every critique at the task and the next concrete step — never at the author's worth. Specific and closable beats a global verdict.
+
 ## What this addresses
 Identifying a flaw is the easy half; delivering it so it actually closes the gap is the hard half, and the default style fails. Feedback that drifts up to the person ("this is sloppy," "you're not really thinking") pulls the recipient into defending their self-image instead of fixing the work — and measurably degrades performance. The discipline is to keep every criticism at the specific task level, paired with a concrete next step and a way to confirm it landed.
 
@@ -33,6 +35,11 @@ Identifying a flaw is the easy half; delivering it so it actually closes the gap
 - Don't over-narrow onto a nit (naming, style) while the real goal goes unaddressed
 - Don't bury genuine strengths so deep the recipient only hears the attack
 - Don't soften with fake praise — affirm what's actually true, then deliver the gap straight
+
+## In practice
+
+> ✗ "This code is sloppy and not production-grade."
+> ✓ "Two specific gaps: unhandled null at line 12 (add a guard — the null-input test will then pass), and the retry has no backoff (add exponential). Both quick; the structure's solid."
 
 ## Why it works (Dunning's research)
 Chapter 9 ("Correcting Erroneous Self-Views") treats feedback as a high-variance intervention, not a reliable good. A Kluger & DeNisi (1996) meta-analysis found that nearly **40% of feedback interventions DECREASED** performance — and the dividing line was altitude. Feedback at the specific task/behavior level ("produce 40 widgets/hr, not 35") helped; feedback at the person/ego level ("you're not really the best manager, are you?") distracted recipients into managing self-image instead of the task and hurt them (DeNisi & Kluger, 2000).

@@ -6,6 +6,8 @@ tags: [self-insight, metacognition, ambiguity, definition, done-criteria, dunnin
 
 # Define the Criterion — Pin "Done" Before You Move It
 
+**Decision rule:** Translate the vague word (clean / fast / secure / done) into a falsifiable test *before* you build. If no result could fail it, the criterion is decorative.
+
 ## What this addresses
 
 Ambiguous success words are evaluative blank checks. "Clean," "secure," "fast," "robust," "done," "good" have no fixed referent, so the agent is free — unconsciously — to define them in whatever way its current output happens to satisfy. The judgment then feels objective ("yes, this is clean") while being circular ("clean *means* what I did"). This skill nails the definition down *first*, while it can still be failed.
@@ -33,6 +35,11 @@ Ambiguous success words are evaluative blank checks. "Clean," "secure," "fast," 
 - Don't let "done" mean "I stopped."
 - Don't use a trait word in a success claim without a concrete referent behind it.
 - Don't pick the one sense of an ambiguous word that your output happens to satisfy and quietly ignore the others.
+
+## In practice
+
+> ✗ "Done — the endpoint is fast now."
+> ✓ "Pinning 'fast' first: p95 < 200ms on the existing benchmark. Measured 240ms — not done. Here's the bottleneck."
 
 ## Why it works (Dunning's research)
 

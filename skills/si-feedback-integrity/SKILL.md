@@ -6,6 +6,8 @@ tags: [self-insight, metacognition, feedback, testing, confirmation-bias, dunnin
 
 # Feedback Integrity — What a Green Light Doesn't Prove
 
+**Decision rule:** Before a passing signal becomes "done," name the one thing it does NOT prove — then decide whether that gap matters.
+
 ## What this addresses
 
 Agents are supposed to learn from outcomes: tests pass, the user says "great," the build is green. But raw experience does not automatically teach the right lesson — the feedback channel is lossy and biased, and the *habits* for reading it tilt toward self-confirmation. This skill treats every success signal as evidence that must be interrogated, not a verdict to be banked.
@@ -33,6 +35,11 @@ Agents are supposed to learn from outcomes: tests pass, the user says "great," t
 - Don't explain away a failing signal to preserve a "done" conclusion.
 - Don't claim credit for a success without checking whether it generalizes.
 - Don't seek only the feedback likely to agree with you.
+
+## In practice
+
+> ✗ "Tests pass — the feature works."
+> ✓ "Tests pass, proving the three cases they cover. They don't touch empty input or concurrent writes — the parts most likely to break. Adding those before I call it done."
 
 ## Why it works (Dunning's research)
 

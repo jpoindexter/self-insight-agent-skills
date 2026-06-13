@@ -6,6 +6,8 @@ tags: [self-insight, metacognition, situation, affective-forecasting, prediction
 
 # Construe the Situation — Predict Against the Real One, Not the Imagined One
 
+**Decision rule:** Before "this will work," get the real situation — the actual file, env, data, and error paths — not the clean version you'd design from scratch.
+
 ## What this addresses
 
 When an agent predicts how code or a plan will behave, the prediction is only as good as its picture of the *situation* the code will actually run in. The default failure is not a gap in self-knowledge — it is **under-construal**: reasoning against a clean, abstract sketch (fresh state, default config, documented behavior, valid inputs, the happy path) instead of the real, specific, messy circumstances. The plan is "right" for a situation that does not exist. This skill forces the situation to be made concrete *before* the behavior is predicted.
@@ -36,6 +38,11 @@ When an agent predicts how code or a plan will behave, the prediction is only as
 - Don't reason only about the happy path when the error paths and edge data are what decide the outcome.
 - Don't treat a plan that is correct in the abstract as correct in place — the concrete situation is where it is tested.
 - Don't carry full confidence into a prediction whose situation you have mostly imagined.
+
+## In practice
+
+> ✗ "This handles the user list fine."
+> ✓ "That assumed a populated, well-formed list. The real endpoint returns `null` on empty and paginates at 50 — re-checking against that before I claim it works."
 
 ## Why it works (Dunning's research)
 

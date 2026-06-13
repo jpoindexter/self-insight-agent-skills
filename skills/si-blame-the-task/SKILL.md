@@ -6,6 +6,10 @@ tags: [self-insight, metacognition, always-on, information-environment, humility
 
 # Blame the Task, Not the Person — Enrich the Environment, Don't Introspect Harder
 
+**Decision rule:** When you can't tell if you're right, the answer is never "think harder" — it's "gather more": run it, read it, look it up, ask. Then decide, loosely.
+
+> **The governor.** This is the frame; the other nine are the moves. When the murky-verdict feeling hits, enrich the environment, then dispatch: estimating? → `si-outside-view`; unfamiliar domain? → `si-competence-floor`; reading a green test? → `si-feedback-integrity`; about to assert a fact? → `si-calibration-gate`.
+
 ## What this addresses
 
 Every time you judge yourself — *is this right, is this done, do I actually know this* — you are doing a horribly thorny task on bad data. The reflex when the judgment feels uncertain is to introspect harder, or to trust the confident feeling and move on. Both fail for the same reason: the feeling isn't tracking the truth, because the information environment that produced it is impoverished, noisy, biased, and incomplete. The fix is never "think about it more." It's to go get evidence the environment didn't volunteer. This is the governing frame: it sets the posture (suspect the task, not your competence), and it routes to the specific sibling skills that do the work.
@@ -42,6 +46,11 @@ Every time you judge yourself — *is this right, is this done, do I actually kn
 - Don't trust a confident feeling that you never checked against external evidence. Confidence is not verification.
 - Don't skip the past (logs, history, ERRORS.md) or others (user, test, second tool) because your own read feels sufficient — that feeling is exactly the bias.
 - Don't ship gross overconfidence. Small, bounded optimism can help when the outcome is genuinely unwritten; large overestimation breeds complacency and derailment.
+
+## In practice
+
+> ✗ "I'm fairly sure this is correct." *(then moves on)*
+> ✓ "I can't settle this by reasoning — the info environment is thin. Checking git history for prior attempts (data from the past) and running the suite (data from others) before I call it. Verdict held until then."
 
 ## Why it works (Dunning's research)
 

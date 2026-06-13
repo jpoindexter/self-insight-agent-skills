@@ -6,6 +6,8 @@ tags: [self-insight, metacognition, planning-fallacy, base-rates, estimation, ou
 
 # Outside View — Predict the Typical Case, Not the Best One
 
+**Decision rule:** Don't read the estimate off your plan. Ask what tasks *like this one* actually take, predict the typical case, then pad it.
+
 ## What this addresses
 
 When predicting an outcome, the natural move is to build a scenario: imagine the steps, see them succeed, read off the result. This *inside view* is the engine of the planning fallacy — it constructs the smooth path and ignores the distribution of what actually happens to tasks like this one. The fix is to step outside the single story and consult the reference class: what happens, on average, to projects of this type?
@@ -35,6 +37,11 @@ When predicting an outcome, the natural move is to build a scenario: imagine the
 - Don't treat "this one is different" as a reason to ignore the base rate — that's what everyone in the reference class said.
 - Don't drop the times it went badly from the data you're averaging over.
 - Don't give a single-point ETA for work with unknowns.
+
+## In practice
+
+> ✗ "This migration's a quick fix — an hour."
+> ✓ "Inside view says an hour. Migrations in this repo average a day once tests and rollback are counted. Estimate: half a day to a day."
 
 ## Why it works (Dunning's research)
 

@@ -66,6 +66,27 @@ Each chapter of *Self-Insight* becomes one skill.
 
 ---
 
+## Which skill fires when
+
+The skills overlap on purpose — they're facets of one discipline — but each owns a distinct trigger. `si-blame-the-task` is the always-on governor; the rest are the specific moves it dispatches.
+
+| When you're about to… | Fire |
+|---|---|
+| state a fact, version, or API shape as true | `si-calibration-gate` |
+| work in an unfamiliar language / framework / domain | `si-competence-floor` |
+| feel sure but can't point to the check behind it | `si-confidence-source` |
+| read a green test / "looks good" as proof of correctness | `si-feedback-integrity` |
+| make a "better / faster / unique / I control this" claim | `si-egocentric-check` |
+| use a vague success word (clean, fast, secure, done) | `si-define-the-criterion` |
+| estimate time, effort, or likelihood of success | `si-outside-view` |
+| predict how code or a plan will behave at runtime | `si-construe-the-situation` |
+| critique code, a plan, or a sub-agent's output | `si-corrective-feedback` |
+| **(any of the above, and you can't tell if you're right)** | **`si-blame-the-task`** — enrich the environment, then dispatch |
+
+Each skill also carries a one-line **Decision rule** at the top, an **In practice** ✗/✓ example, and — for the four that circle "distrust your confidence" — a **Sits next to** note marking its boundary with its neighbors.
+
+---
+
 ## How it works
 
 Each skill is a single `SKILL.md` with YAML frontmatter (`name`, `description`, `tags`) and five sections:
@@ -112,6 +133,24 @@ You don't have to install the whole pack always-on. Any `SKILL.md` can be invoke
 ## Companion packs
 
 - **[neurodivergent-agent-skills](https://github.com/jpoindexter/neurodivergent-agent-skills)** — executive-function skills for how an agent should *work alongside* a neurodivergent developer. Where this pack is about the agent knowing *itself*, that pack is about the agent supporting *you*.
+
+---
+
+## Development
+
+Validate every skill's frontmatter and section structure:
+
+```bash
+./scripts/validate-skills.sh
+```
+
+The validator checks that each `SKILL.md` has the required frontmatter keys (`name`, `description`, `tags`), that the directory name matches the declared `name`, and that all five body sections are present. Run it before committing changes.
+
+---
+
+## How this pack was built
+
+This pack was authored by an AI agent that read all 242 pages of Dunning's book, mapped each chapter to a skill, and wrote the instructions — then applied the pack's own discipline to its work: it verified (rather than asserted) that the installer runs, and grepped the source text to confirm all 26 cited authors are real, not hallucinated. The irony is the point — an agent prone to exactly the roadblocks Dunning describes is the ideal first user of skills designed to correct them.
 
 ---
 

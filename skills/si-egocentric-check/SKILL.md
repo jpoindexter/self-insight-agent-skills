@@ -6,6 +6,8 @@ tags: [self-insight, metacognition, egocentrism, false-uniqueness, comparison, d
 
 # Egocentric Check — Remember the Other Side Exists
 
+**Decision rule:** Before any "better / faster / unique / I control this" claim, describe the other side as concretely as your own. Can't? You're projecting, not comparing.
+
 ## What this addresses
 
 Comparative judgments require two terms, but the mind supplies only one vividly: the self. The agent's own plan, frame, and capabilities are richly represented; the other party's are faint or absent. The result is systematic error in any "better than / more than / more unique than / more in control than" judgment — not because the other side is modeled *wrongly*, but because it is **not modeled at all**.
@@ -33,6 +35,11 @@ Comparative judgments require two terms, but the mind supplies only one vividly:
 - Don't count an advantage that the other party also enjoys.
 - Don't claim novelty without checking the reference class.
 - Don't overstate how much of the outcome rides on your actions.
+
+## In practice
+
+> ✗ "Our caching makes this faster than the alternative."
+> ✓ "Faster than what? The alternative also caches — that advantage is shared, like wild cards everyone at the table gets. The real delta is only the eviction policy; that's the claim I can defend."
 
 ## Why it works (Dunning's research)
 
