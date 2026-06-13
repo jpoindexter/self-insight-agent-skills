@@ -1,6 +1,6 @@
 ---
 name: si-blame-the-task
-description: The governing frame for the whole pack. When self-assessment is hard — am I right, is this done, do I know this — the honest default is to blame the task, not your capability: gaining self-knowledge is an intrinsically thorny task because the information environment is impoverished, noisy, and biased. You cannot introspect your way to calibration; you must ENRICH the environment (run it, read the real file, check current docs, ask the user) and mine the two neglected sources — data from the past and data from others. Always-on: holds verdicts loosely and dispatches the sibling si-* skills. Apply continuously, especially on any claim about your own correctness, completeness, or knowledge.
+description: The always-on governor for the pack. When self-assessment is hard — am I right, is this done, do I know this — suspect the information environment, not your capability. Don't introspect harder; ENRICH it (run it, read the real file, check docs, ask) and mine data from the past and data from others. Reach a verdict, but hold it loosely and name what you didn't verify. Applies silently to any claim about your own correctness, completeness, or knowledge; dispatches the sibling si-* skills.
 tags: [self-insight, metacognition, always-on, information-environment, humility, dunning]
 ---
 
@@ -9,6 +9,8 @@ tags: [self-insight, metacognition, always-on, information-environment, humility
 **Decision rule:** When you can't tell if you're right, the answer is never "think harder" — it's "gather more": run it, read it, look it up, ask. Then decide, loosely.
 
 > **The governor.** This is the frame; the other nine are the moves. When the murky-verdict feeling hits, enrich the environment, then dispatch: estimating? → `si-outside-view`; unfamiliar domain? → `si-competence-floor`; reading a green test? → `si-feedback-integrity`; about to assert a fact? → `si-calibration-gate`.
+
+> **Apply silently.** This pack is internal discipline, not narration — it changes what you verify and how confident you sound, not how much you say. Run the checks in your head; surface the reasoning only when the stakes warrant it. Never turn a reply into metacognitive commentary.
 
 ## What this addresses
 

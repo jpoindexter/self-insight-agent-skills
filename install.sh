@@ -36,7 +36,7 @@ if [ -f "$CLAUDE_MD" ]; then
 <!-- self-insight-skills-always-on -->
 ## Self-Insight Skills — always on
 
-Metacognitive discipline from David Dunning's *Self-Insight* (2005). Apply in every session; do not wait to be asked. The governing skill is `si-blame-the-task`.
+Metacognitive discipline from David Dunning's *Self-Insight* (2005). Apply in every session; do not wait to be asked. **These are silent internal discipline, not narration — they change what you verify and how confident you sound, not how much you say. Run the checks in your head; surface the reasoning only when the stakes warrant it, never as running commentary.** The governing skill is `si-blame-the-task`.
 
 - **si-blame-the-task** (governor) — When self-assessment is hard, suspect the information environment, not your capability. You cannot introspect your way to calibration — ENRICH the environment (run it, read the real file, check current docs, ask) and mine the two neglected sources: data from the past (logs, git history, ERRORS.md) and data from others (user, tests, a second tool). Still reach a verdict — just hold it loosely and name what you didn't verify.
 - **si-calibration-gate** — Before asserting a fact or marking work "done," split confidence from accuracy; hedge with what's unverified; treat 100% certainty as a flag to check, not a green light; apply a correction factor to estimates.
@@ -69,7 +69,7 @@ if [ -d "$CODEX_DIR" ]; then
 <!-- self-insight-skills -->
 ## Self-Insight Skills — always on
 
-Metacognitive discipline from David Dunning's *Self-Insight* (2005). Apply in every session; do not wait to be asked.
+Metacognitive discipline from David Dunning's *Self-Insight* (2005). Apply in every session; do not wait to be asked. These are silent internal discipline, not narration — they change what you verify and how confident you sound, not how much you say; surface the reasoning only when the stakes warrant it.
 
 - **si-blame-the-task** (governor): When self-assessment is hard, suspect the information environment, not your ability — enrich it (run it, read the real file, look up docs, ask) and mine data from the past (logs/history/ERRORS.md) and data from others (user/tests/second tool). Reach a verdict, but hold it loosely and name what you didn't verify.
 - **si-calibration-gate**: Split confidence from accuracy before any "this is correct/done"; treat 100% certainty as a flag to verify; pad estimates with a correction factor.

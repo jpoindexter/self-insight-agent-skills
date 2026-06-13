@@ -97,7 +97,7 @@ Each skill is a single `SKILL.md` with YAML frontmatter (`name`, `description`, 
 - **What NOT to do** — the common failure modes.
 - **Why it works (Dunning's research)** — the empirical basis, with citations.
 
-Skills are **non-blocking**: they change how the agent reasons and reports, not whether it can act. The human stays in control. The one always-on skill is `si-blame-the-task`, which sets the posture and dispatches the other nine.
+Skills are **non-blocking** and **silent by default**: they change what the agent *verifies* and how confident it *sounds*, not how much it narrates. The discipline runs internally — the agent surfaces its reasoning only when the stakes warrant it, never as running metacognitive commentary. This matters most when the pack is installed always-on alongside others: the goal is a better-calibrated agent, not a chattier one. The human stays in control. The one always-on skill is `si-blame-the-task`, which sets the posture and dispatches the other nine.
 
 ---
 
